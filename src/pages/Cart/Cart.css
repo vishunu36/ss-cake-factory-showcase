@@ -1,0 +1,13 @@
+.cart {
+  padding: 1rem 0;
+}
+
+.cart__title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.cart__text {
+  color: #555;
+}

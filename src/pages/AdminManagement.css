@@ -1,0 +1,221 @@
+.admin-management {
+  width: min(1120px, 100%);
+  min-height: calc(100vh - 100px);
+  margin: 0 auto;
+  padding: 36px 24px 56px;
+  color: #172033;
+}
+
+.admin-management__header {
+  margin-bottom: 24px;
+}
+
+.admin-management__header h1,
+.admin-management__form h2,
+.admin-management__list > h2 {
+  color: #12356b;
+}
+
+.admin-management__header p,
+.admin-management__row p,
+.admin-management__card p {
+  margin-top: 6px;
+  color: #5d6675;
+  line-height: 1.5;
+}
+
+.admin-management__form,
+.admin-management__card {
+  margin-bottom: 24px;
+  padding: 24px;
+  border: 1px solid #dfe4ec;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(17, 44, 80, 0.06);
+}
+
+.admin-management__form h2,
+.admin-management__list > h2 {
+  margin: 0 0 18px;
+  font-size: 21px;
+}
+
+.admin-management__fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.admin-management__fields label,
+.admin-management__card label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #263248;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.admin-management__fields input:not([type="checkbox"]),
+.admin-management__fields textarea,
+.admin-management__card select,
+.admin-management__card textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #cbd3df;
+  border-radius: 8px;
+  background: #fff;
+  color: #172033;
+  font: inherit;
+}
+
+.admin-management__fields textarea,
+.admin-management__card textarea {
+  resize: vertical;
+}
+
+.admin-management__wide {
+  grid-column: 1 / -1;
+}
+
+.admin-management__fields .admin-management__check {
+  flex-direction: row;
+  align-items: center;
+  gap: 9px;
+}
+
+.admin-management__check input {
+  width: 18px;
+  height: 18px;
+}
+
+.admin-management__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.admin-management__actions button {
+  min-height: 40px;
+  padding: 9px 15px;
+  border: 1px solid #12356b;
+  border-radius: 8px;
+  background: #12356b;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-management__actions button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.admin-management__actions .admin-management__secondary {
+  background: #fff;
+  color: #12356b;
+}
+
+.admin-management__actions .admin-management__danger {
+  border-color: #9c2c2c;
+  background: #fff;
+  color: #9c2c2c;
+}
+
+.admin-management__message {
+  margin-top: 14px;
+  color: #214f36;
+}
+
+.admin-management__list {
+  margin-top: 30px;
+}
+
+.admin-management__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 17px 0;
+  border-bottom: 1px solid #e6e9ef;
+}
+
+.admin-management__row h3,
+.admin-management__card h2 {
+  margin: 0;
+  color: #12356b;
+  overflow-wrap: anywhere;
+}
+
+.admin-management__card .admin-management__row {
+  padding-top: 0;
+  border: 0;
+}
+
+.admin-management__card .admin-management__row label {
+  min-width: 180px;
+}
+
+.admin-management__order-items {
+  margin: 14px 0;
+  padding-left: 22px;
+  color: #3c4656;
+  line-height: 1.7;
+}
+
+.admin-management__notes {
+  max-width: 100%;
+}
+
+.admin-management__status {
+  padding: 28px 20px;
+}
+
+@media (max-width: 700px) {
+  .admin-management {
+    padding: 26px 16px 42px;
+  }
+
+  .admin-management__form,
+  .admin-management__card {
+    padding: 19px 16px;
+  }
+
+  .admin-management__fields {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-management__wide {
+    grid-column: auto;
+  }
+
+  .admin-management__row {
+    align-items: flex-start;
+  }
+
+  .admin-management__card .admin-management__row {
+    flex-direction: column;
+  }
+
+  .admin-management__card .admin-management__row label {
+    width: 100%;
+  }
+}
+
+@media (max-width: 440px) {
+  .admin-management__row:not(.admin-management__card .admin-management__row) {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .admin-management__actions {
+    width: 100%;
+  }
+
+  .admin-management__actions button {
+    flex: 1 1 auto;
+  }
+}

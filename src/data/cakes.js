@@ -435,646 +435,649 @@ const customCakeDetails = {
         price: "₹1100",
     },
     71: {
-        name: "Doraemon Cake ",
-        flavor: "Butterscoch / pineapple/ Strawberry",
-        weight: "2kg",
-        price: "₹800",
-    },
+    name: "Doraemon Cake",
+    flavor: "Butterscotch / pineapple/ Strawberry",
+    weight: "2kg",
+    price: "₹800",
+    image: "/assets/cake72.jpeg",
+},
     72: {
-        name: "Sea fish cake",
-        flavor: "Butterscoch / pineapple/ Strawberry",
-        weight: "2 KG",
-        price: "₹1000",
-    },
-    73: {
-        name: "Chef Cake",
-        flavor: "Butterscoch / pineapple/ Strawberry",
-        weight: "2KG",
-        price: "₹1400",
-    },
+  name: "Chef Cake",
+  flavor: "Butterscotch / pineapple/ Strawberry",
+  weight: "2 KG",
+  price: "₹1400",
+},
+
+73: {
+  name: "Butterfly Cake",
+  flavor: "Butterscotch / pineapple/ Strawberry",
+  weight: "1 KG",
+  price: "₹500",
+},
+    
     74: {
-        name: "Butterfly Cake",
-        flavor: "Butterscoch / pineapple/ Strawberry",
-        weight: "1 kg",
-        price: "₹500",
-    },
-    75: {
         name: "Frozen Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: " 2KG",
         price: "₹1100",
     },
-    76: {
+    75: {
         name: "Flower 3-Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "6kg",
         price: "₹3000",
     },
-    77: {
+    76: {
         name: "Star Teddy step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2000",
     },
-    78: {
+    77: {
         name: "Suppeer-man daddy Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹800",
     },
-    79: {
+    78: {
         name: "Letter Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1/2 kg/ per- each cake",
         price: "₹180",
     },
-    80: {
+    79: {
         name: "R.T.C - Reterment TG cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1500",
     },
-    81: {
+    80: {
         name: "Rabbit Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹800",
     },
-    82: {
+    81: {
         name: "Design Photo Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹800",
     },
-    83: {
+    82: {
         name: "Butterfly Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹1500",
     },
-    84: {
+    83: {
         name: "Frozen Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1100",
     },
-    85: {
+    84: {
         name: "Animal 3 - step cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "6 KG",
         price: "₹3200",
     },
-    86: {
+    85: {
         name: "Animal step cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹1800",
     },
-    87: {
+    86: {
         name: "King 1st Birthday Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2200",
     },
-    88: {
+    87: {
         name: " Butterfly 1st Birthday Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹1800",
     },
-    89: {
+    88: {
         name: "Robo Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1600",
     },
-    90: {
+    89: {
         name: "Spiderman face Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹400"
     },
-    91: {
+    90: {
         name: " Annivarsary Flower Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2100",
     },
-    92: {
+    91: {
         name: "Sai Letter cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1KG - per each letter. ",
         price: "₹350",
     },
-    93: {
+    92: {
         name: "Mothers Day Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹350",
     },
-    94: {
+    93: {
         name: " 1/2 Letters Cakes",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: " each cake 1/2kg",
         price: "₹180",
     },
-    95: {
+    94: {
         name: "Anniversary Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1300",
     },
-    96: {
+    95: {
         name: "Ragnigaddha",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1300",
     },
-    97: {
+    96: {
         name: "1/2 - 6months cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹800",
     },
-    98: {
+    97: {
         name: "Engagement Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1400",
     },
-    99: {
+    98: {
         name: "Star Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 kg",
         price: "₹1000",
     },
-    100: {
+    99: {
         name: "Car step cake ",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2400",
     },
-    101: {
+    100: {
         name: "Butterfly 3 - step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "6kg",
         price: "₹3000",
     },
-    102: {
+    101: {
         name: "Chocolat cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹350",
     },
-    103: {
+    102: {
         name: "Butterscotch premium Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹300",
     },
-    104: {
+    103: {
         name: "Butterscotch  Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1kg",
         price: "₹250",
     },
-    105: {
+    104: {
         name: "Black Forest",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹350",
     },
-    106: {
+    105: {
         name: "Fish Doll cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1400",
     },
-    107: {
+    106: {
         name: "Butterfly Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹500",
     },
-    108: {
+    107: {
         name: "Droctor Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 kg",
         price: "₹450",
     },
 
-    109: {
+    108: {
         name: "Doraemon Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1600",
     },
-    110: {
+    109: {
         name: "Heart Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1kg",
         price: "₹400",
     },
-    111: {
+    110: {
         name: "Flight Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1400",
     },
-    112: {
+    111: {
         name: "Car Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1600",
     },
-    113: {
+    112: {
         name: "Butterfly step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹1500",
     },
-    114: {
+    113: {
         name: "Engagement Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2400",
     },
-    115: {
+    114: {
         name: "bike Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 kg",
         price: "₹2000",
     },
-    116: {
+    115: {
         name: "Babby Doll",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: " KG",
         price: "₹900",
     },
-    117: {
+    116: {
         name: "Panda Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹800",
     },
-    118: {
+    117: {
         name: "Gym Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1400",
     },
-    119: {
+    118: {
         name: "Cloud step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹1950",
     },
-    120: {
+    119: {
         name: "Princess Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1500",
     },
-    121: {
+    120: {
         name: "Police Kids Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1600",
     },
-    122: {
+    121: {
         name: "Baby Moana Step  Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2100",
     },
-    123: {
+    122: {
         name: "Teddy step cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2300",
     },
 
-    124: {
+    123: {
         name: "Merry Christmas Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1100",
     },
-    125: {
+    124: {
         name: "Old Monk Design Cake Note: Old Monk  Bottle's your's only.",
         flavor: "Chocolat Cake",
         weight: "2kg",
         price: "₹1500",
 
     },
-    126: {
+    125: {
         name: "Wine Design Cake",
         flavor: "...",
         weight: "...",
         price: "₹...",
     },
-    127: {
+    126: {
         name: "chocolat step cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2000",
     },
-    128: {
+    127: {
         name: "Messi-Foot Ball Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1500",
     },
-    129: {
+    128: {
         name: "Teddy Doll Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2400",
     },
-    130: {
+    129: {
         name: "Calender Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1300",
     },
-    131: {
+    130: {
         name: "Peppa pig step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2500",
     },
-    132: {
+    131: {
         name: "Almond Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹400",
     },
-    133: {
+    132: {
         name: "Car Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1500",
     },
-    134: {
+    133: {
         name: "Teddy cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1200",
     },
-    135: {
+    134: {
         name: "Butterfly cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹550",
     },
-    136: {
+    135: {
         name: "Chocolat step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹1600",
     },
-    137: {
+    136: {
         name: "Boss Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2100",
     },
-    138: {
+    137: {
         name: "Chicken Legpice Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1300",
     },
-    139: {
+    138: {
         name: "Baby Boss stepp cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1950",
     },
-    140: {
+    139: {
         name: "Micky Mouse step cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹1950",
     },
-    141: {
+    140: {
         name: "Teddy Baby Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2400",
     },
-    142: {
+    141: {
         name: "Girls Design Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2300",
     },
 
-    143: {
+    142: {
         name: "..",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: ".. KG",
         price: "₹...",
     },
-    144: {
+    143: {
         name: "...",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "..kg",
         price: "₹...",
     },
-    145: {
+    144: {
         name: ".....",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3KG",
         price: "₹1499",
     },
-    146: {
+    145: {
         name: "..... Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹...",
     },
-    147: {
+    146: {
         name: "Micky Mouse Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹...",
     },
-    148: {
+    147: {
         name: "......",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: ".... KG",
         price: "₹....",
     },
-    149: {
+    148: {
         name: "Engagement step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "6kg",
         price: "₹3000",
     },
-    150: {
+    149: {
         name: "Butterfly Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹600",
     },
-    151: {
+    150: {
         name: "white Forest Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1 KG",
         price: "₹400",
     },
-    152: {
+    151: {
         name: "Mom To Be Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1kg",
         price: "₹600",
     },
-    153: {
+    152: {
         name: "Lover Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1400",
     },
-    154: {
+    153: {
         name: "Black Forest Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
 
     },
-    155: {
+    154: {
         name: "Doll cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1800",
     },
-    156: {
+    155: {
         name: "1st Birthday step  Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2500",
     },
-    157: {
+    156: {
         name: "Princess cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "....",
         price: "₹...",
     },
 
-    158: {
+    157: {
         name: "......",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: ".... KG",
         price: "₹....",
     },
-    159: {
+    158: {
         name: "Cricket Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2800",
     },
 
-    160: {
+    159: {
         name: "Doll cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹900",
     },
-    161: {
+    160: {
         name: "Car Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2200",
     },
-    162: {
+    161: {
         name: "Teddy cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2400",
     },
-    163: {
+    162: {
         name: "..........",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "..... KG",
         price: "₹.....",
     },
-    164: {
+    163: {
         name: "....",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "... KG",
         price: "₹...",
     },
-    165: {
+    164: {
         name: "Engagement Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹1800",
     },
-    166: {
+    165: {
         name: ".....",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "... KG",
         price: "₹.....",
     },
-    167: {
+    166: {
         name: "Step doll Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "4kg",
         price: "₹1800",
     },
-    168: {
+    167: {
         name: "Unicon Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "5 KG",
         price: "₹3500",
     },
-    169: {
+    168: {
         name: " Twins Step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹2500",
     },
 
-    170: {
+    169: {
         name: ".....",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "...KG",
         price: "₹...",
     },
-    171: {
+    170: {
         name: "Cricket Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1400",
     },
-    172: {
+    171: {
         name: "Micky Mouse",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3KG",
         price: "₹2100",
     },
-    173: {
+    172: {
         name: "...",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: ".... KG",
         price: "₹...",
     },
-    174: {
+    173: {
         name: "Teddy Cake  Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "6kg",
         price: "₹3600",
     },
-    175: {
+    174: {
         name: "",
         flavor: "",
         weight: "",
         price: "",
     },
-    176: {
+    175: {
         name: "",
         flavor: "",
         weight: "",
         price: "₹",
+    },
+    176: {
+        name: "",
+        flavor: "",
+        weight: "",
+        price: "",
     },
     177: {
         name: "",
@@ -1089,28 +1092,28 @@ const customCakeDetails = {
         price: "",
     },
     179: {
-        name: "",
-        flavor: "",
-        weight: "",
-        price: "",
-    },
-    180: {
         name: "Forest",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹3000",
     },
-    181: {
+    180: {
         name: "",
         flavor: "",
         weight: "",
         price: "",
     },
-    182: {
+    181: {
         name: "Step Cake ",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹1800",
+    },
+    182: {
+        name: "",
+        flavor: "",
+        weight: "",
+        price: "",
     },
     183: {
         name: "",
@@ -1118,13 +1121,13 @@ const customCakeDetails = {
         weight: "",
         price: "",
     },
+
     184: {
         name: "",
         flavor: "",
         weight: "",
         price: "",
     },
-
     185: {
         name: "",
         flavor: "",
@@ -1138,40 +1141,40 @@ const customCakeDetails = {
         price: "",
     },
     187: {
-        name: "",
-        flavor: "",
-        weight: "",
-        price: "",
-    },
-    188: {
         name: "Princess photo Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1200",
     },
-    189: {
+    188: {
         name: "Engagement step cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2000",
     },
-    190: {
+    189: {
         name: "Fruits Butterscoch",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "1kg",
         price: "₹600",
     },
-    191: {
+    190: {
         name: "Number Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "4 KG",
         price: "₹1400",
     },
-    192: {
+    191: {
         name: "Cat Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
         price: "₹1000",
+    },
+    192: {
+        name: "",
+        flavor: "",
+        weight: "",
+        price: "",
     },
     193: {
         name: "",
@@ -1192,16 +1195,16 @@ const customCakeDetails = {
         price: "",
     },
     196: {
-        name: "",
-        flavor: "",
-        weight: "",
-        price: "",
-    },
-    197: {
         name: "Butterscotch Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹800",
+    },
+    197: {
+        name: "",
+        flavor: "",
+        weight: "",
+        price: "",
     },
     198: {
         name: "",
@@ -1210,62 +1213,62 @@ const customCakeDetails = {
         price: "",
     },
     199: {
-        name: "",
-        flavor: "",
-        weight: "",
-        price: "",
-    },
-    200: {
         name: " Animal step Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹3200",
     },
-    201: {
-        name: "Hear sheap Step cake",
+    200: {
+        name: "Heart sheap Step cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹1600",
     },
-    202: {
+    201: {
         name: "",
         flavor: "",
         weight: "",
         price: "",
     },
-    203: {
+    202: {
         name: "Step cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3kg",
         price: "₹1600",
     },
 
-    204: {
+    203: {
         name: "",
         flavor: "",
         weight: "",
         price: "",
     },
-    205: {
+    204: {
         name: "photo cake ",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "7kg",
         price: "₹2800",
     },
-    206: {
+    205: {
         name: "",
         flavor: "",
         weight: "",
         price: "",
     },
-    207: {
+    206: {
         name: "Engegament Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "3 KG",
         price: "₹2100",
     },
-    208
+    207
         : {
+        name: "",
+        flavor: "",
+        weight: "",
+        price: "",
+    },
+    208: {
         name: "",
         flavor: "",
         weight: "",
@@ -1278,24 +1281,18 @@ const customCakeDetails = {
         price: "",
     },
     210: {
-        name: "",
-        flavor: "",
-        weight: "",
-        price: "",
-    },
-    211: {
         name: "Makeup kit Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1700",
     },
-    212: {
+    211: {
         name: "Saree Cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2 KG",
         price: "₹1300",
     },
-    213: {
+    212: {
         name: "Friendship cake",
         flavor: "Butterscoch / pineapple/ Strawberry",
         weight: "2kg",
@@ -1313,13 +1310,12 @@ const cakes = imageArray.map((image, index) => {
 
     return {
         id,
-        image,
+        image: custom.image || image,
         name: custom.name || `Cake ${id}`,
         flavor: custom.flavor || "All flavors Available",
         weight: custom.weight || "Custom Weight",
         price: custom.price || "Contact for Price",
-        location: "https://www.google.com/maps",
-        whatsapp: "https://wa.me/919666725858",
+        
 
     };
 });

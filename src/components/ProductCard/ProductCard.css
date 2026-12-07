@@ -1,0 +1,471 @@
+/* ================================
+   PRODUCT CARD
+   Mobile-first compact layout
+================================ */
+
+:root {
+  --pc-bg: #ffffff;
+  --pc-ink: #1a1a1a;
+  --pc-muted: #777;
+  --pc-line: #eeeeee;
+  --pc-accent: #e23744;
+  --pc-green: #1a7a4c;
+}
+
+
+/* ================================
+   CARD
+================================ */
+
+.pc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid var(--pc-line);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+
+/* ================================
+   IMAGE AREA
+================================ */
+
+.pc__media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 0.72;
+  background: #faf7f5;
+  overflow: hidden;
+}
+
+
+/* Image */
+
+.pc__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  cursor: pointer;
+}
+
+
+/* ================================
+   DISCOUNT
+================================ */
+
+.pc__off {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  z-index: 2;
+
+  font-size: 8px;
+  font-weight: 700;
+
+  color: #fff;
+  background: var(--pc-accent);
+
+  padding: 3px 5px;
+  border-radius: 5px;
+}
+
+
+/* ================================
+   FAVORITE
+================================ */
+
+.pc__fav {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  z-index: 3;
+
+  width: 24px;
+  height: 24px;
+
+  display: grid;
+  place-items: center;
+
+  font-size: 11px;
+  line-height: 1;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+
+  cursor: pointer;
+}
+
+
+/* ================================
+   ADD BUTTON
+================================ */
+
+.pc__add {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  z-index: 3;
+
+  width: 27px;
+  height: 27px;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  color: var(--pc-accent);
+  background: #fff;
+
+  border: 1px solid #ddd;
+  border-radius: 7px;
+
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.15);
+
+  cursor: pointer;
+}
+
+
+/* ================================
+   QUANTITY STEPPER
+================================ */
+
+.pc__stepper {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+
+  background: var(--pc-accent);
+
+  border-radius: 7px;
+  overflow: hidden;
+}
+
+
+.pc__stepper button {
+  width: 22px;
+  height: 27px;
+
+  border: none;
+  background: transparent;
+  color: white;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+
+.pc__stepper span {
+  min-width: 17px;
+
+  text-align: center;
+
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+
+/* ================================
+   BODY
+================================ */
+
+.pc__body {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+
+  padding: 5px;
+}
+
+
+/* ================================
+   RATING
+================================ */
+
+.pc__rating {
+  align-self: flex-start;
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: 2px;
+
+  font-size: 8px;
+  font-weight: 700;
+
+  color: var(--pc-green);
+  background: #eaf6ef;
+
+  padding: 1px 4px;
+
+  border-radius: 5px;
+}
+
+
+.pc__star {
+  font-size: 8px;
+}
+
+
+/* ================================
+   NAME
+================================ */
+
+.pc__name {
+  margin: 2px 0 0;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  line-height: 1.15;
+
+  color: var(--pc-ink);
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+
+  min-height: 23px;
+}
+
+
+/* ================================
+   WEIGHT
+================================ */
+
+.pc__weight {
+  margin: 0;
+
+  font-size: 8px;
+
+  color: var(--pc-muted);
+}
+
+
+/* ================================
+   PRICE
+================================ */
+
+.pc__price {
+  display: flex;
+  align-items: baseline;
+
+  gap: 3px;
+
+  margin-top: 1px;
+}
+
+
+.pc__now {
+  font-size: 11px;
+  font-weight: 700;
+
+  color: var(--pc-ink);
+}
+
+
+.pc__mrp {
+  font-size: 8px;
+
+  color: var(--pc-muted);
+
+  text-decoration: line-through;
+}
+
+
+/* ================================
+   VIEW DETAILS
+================================ */
+
+.pc__details {
+  width: 100%;
+
+  margin-top: 2px;
+
+  padding: 4px 2px;
+
+  font-size: 8px;
+  font-weight: 600;
+
+  color: var(--pc-accent);
+  background: #fff;
+
+  border: 1px solid var(--pc-accent);
+
+  border-radius: 7px;
+
+  cursor: pointer;
+}
+
+
+/* ================================
+   MOBILE
+   2 COLUMNS
+   SMALL CARDS
+================================ */
+
+@media (max-width: 639px) {
+
+  .pc {
+    border-radius: 8px;
+  }
+
+  .pc__media {
+    aspect-ratio: 1 / 0.72;
+  }
+
+  .pc__fav {
+    width: 22px;
+    height: 22px;
+
+    top: 4px;
+    right: 4px;
+
+    font-size: 10px;
+  }
+
+  .pc__add {
+    width: 25px;
+    height: 25px;
+
+    right: 4px;
+    bottom: 4px;
+
+    font-size: 16px;
+  }
+
+  .pc__body {
+    gap: 2px;
+    padding: 5px;
+  }
+
+  .pc__rating {
+    font-size: 8px;
+    padding: 1px 4px;
+  }
+
+  .pc__name {
+    font-size: 10px;
+    line-height: 1.15;
+    min-height: 23px;
+  }
+
+  .pc__weight {
+    font-size: 8px;
+  }
+
+  .pc__now {
+    font-size: 11px;
+  }
+
+  .pc__mrp {
+    font-size: 8px;
+  }
+
+  .pc__details {
+    margin-top: 2px;
+    padding: 4px 2px;
+    font-size: 8px;
+  }
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (min-width: 640px) {
+
+  .pc__media {
+    aspect-ratio: 1 / 0.85;
+  }
+
+  .pc__body {
+    padding: 10px;
+  }
+
+  .pc__name {
+    font-size: 13px;
+    line-height: 1.25;
+  }
+
+  .pc__now {
+    font-size: 14px;
+  }
+
+  .pc__details {
+    font-size: 11px;
+    padding: 7px;
+  }
+}
+
+
+/* ================================
+   DESKTOP
+================================ */
+
+@media (min-width: 900px) {
+
+  .pc__media {
+    aspect-ratio: 1 / 0.9;
+  }
+
+  .pc__fav {
+    width: 28px;
+    height: 28px;
+    font-size: 13px;
+  }
+
+  .pc__add {
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+  }
+}
+
+
+/* ================================
+   ACCESSIBILITY
+================================ */
+
+.pc button:focus-visible {
+  outline: 2px solid var(--pc-accent);
+  outline-offset: 2px;
+}
+
+.pc:focus-visible {
+  outline: 2px solid var(--pc-accent);
+  outline-offset: 2px;
+}
+
+
+/* ================================
+   REDUCE MOTION
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .pc,
+  .pc__add,
+  .pc__fav,
+  .pc__details,
+  .pc__stepper button {
+    transition: none;
+  }
+}

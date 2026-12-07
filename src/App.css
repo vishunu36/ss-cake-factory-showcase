@@ -9,8 +9,8 @@ html {
 }
 
 body {
-  background: #00145c;
-  color: White;
+  background: #5b68f3;
+  color: rgb(99, 113, 120);
 }
 
 a {
@@ -21,7 +21,7 @@ a {
   width: 95%;
   margin: 20px auto;
   padding: 15px 30px;
-  background: #112266;
+  background: #8fa0e6;
   border-radius: 20px;
 
   display: flex;
@@ -63,11 +63,13 @@ a {
 }
 
 .whatsapp-btn {
-  background: #25d366;
-  color: white;
-  padding: 12px 25px;
-  border-radius: 30px;
-  font-weight: bold;
+  background: #35dc83;
+  color: rgb(121, 231, 53);
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  box-shadow: 0 4px 10px rgba(47, 125, 92, 0.18);
 }
 
 .hero-section {
@@ -94,7 +96,7 @@ a {
 
 .hero-text h1 {
   margin-top: 25px;
-  font-size: 80px;
+  font-size:  clamp(2rem, 6vw, 3.4rem);;
   line-height: 1.1;
 }
 
@@ -105,31 +107,61 @@ a {
 
 .buttons {
   display: flex;
-  gap: 15px;
+  gap: 10px;
   flex-wrap: wrap;
   margin-top: 30px;
+}
+
+.buttons .call-btn,
+.buttons .wa-btn,
+.buttons .location-btn {
+  padding: 8px 13px;
+  font-size: 0.84rem;
+  min-height: 38px;
+}
+
+.call-btn {
+  background: #f4c95d;
+  color: #23395b;
 }
 
 .call-btn,
 .wa-btn,
 .location-btn {
-  padding: 15px 25px;
-  border-radius: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  border-radius: 999px;
   color: white;
-  font-weight: bold;
+  font-weight: 600;
+  font-size: 0.94rem;
+  line-height: 1.1;
+  border: 1px solid transparent;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
 .call-btn {
-  background: #ffc107;
-  color: black;
+  background: #f4c95d;
+  color: #23395b;
 }
 
 .wa-btn {
-  background: #25d366;
+  background: #2f7d5c;
 }
 
 .location-btn {
-  background: #ff5722;
+  background: #e9eef5;
+  color: #23395b;
+  border-color: #d8e0eb;
+  box-shadow: none;
+}
+
+.call-btn:hover,
+.wa-btn:hover,
+.location-btn:hover {
+  transform: translateY(-1px);
 }
 
 .hero-image {
@@ -291,7 +323,7 @@ a {
   }
 
   .hero-text h1 {
-    font-size: 55px;
+    font-size: clamp(2rem, 6vw, 3.4rem);
   }
 
   .hero-text p {
@@ -359,20 +391,20 @@ a {
 
   .location-btn,
   .whatsapp-btn {
-    padding: 10px 18px;
-    border-radius: 25px;
-    font-size: 14px;
-    font-weight: bold;
+    padding: 9px 14px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 600;
     color: white;
   }
 
   .location-btn {
-    background: orange;
-    color: white;
+    background: #e9eef5;
+    color: #23395b;
   }
 
   .whatsapp-btn {
-    background: green;
+    background: #2f7d5c;
     color: white;
   }
 
@@ -400,6 +432,14 @@ a {
   transition-timing-function: linear !important;
 }
 
+.trending-cake-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
 .cake-buttons a {
   padding: 8px 14px;
   border-radius: 20px;
@@ -413,5 +453,108 @@ a {
     text-align: center;
     padding: 12px;
     font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    width: 92%;
+    min-height: 0;
+    padding: 28px 0;
+    gap: 24px;
+  }
+
+  .hero-text p {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  .buttons {
+    margin-top: 22px;
+  }
+
+  .buttons .call-btn,
+  .buttons .wa-btn,
+  .buttons .location-btn {
+    min-height: 44px;
+  }
+
+  .hero-image img {
+    display: block;
+    margin: 0 auto;
+  }
+
+  .slider-section {
+    width: 92%;
+    margin: 32px auto;
+  }
+
+  .slider-section h2,
+  .menu-section h2,
+  .location-section h2,
+  .contact-section h2 {
+    font-size: clamp(1.5rem, 6vw, 2rem);
+  }
+
+  .slider-section h2 {
+    margin-bottom: 20px;
+  }
+
+  .menu-section,
+  .location-section,
+  .contact-section {
+    width: 92%;
+    margin: 40px auto;
+  }
+
+  .menu-section h2 {
+    margin-bottom: 20px;
+  }
+
+  .contact-buttons {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .contact-buttons a {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 480px) {
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .buttons > :first-child {
+    grid-column: 1 / -1;
+  }
+
+  .buttons .call-btn,
+  .buttons .wa-btn,
+  .buttons .location-btn {
+    min-width: 0;
+    padding: 10px 8px;
+    font-size: 0.82rem;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: clamp(2rem, 9vw, 2.6rem);
+  }
+
+  .hero-image img {
+    border-radius: 16px;
+  }
+
+  .contact-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-buttons .wa-btn {
+    grid-column: 1 / -1;
   }
 }

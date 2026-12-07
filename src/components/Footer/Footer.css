@@ -1,0 +1,130 @@
+/* =========================
+   Footer
+   ========================= */
+
+.footer {
+    background: #0a1a4f;
+    color: #ffffff;
+    padding: 45px 24px 20px;
+}
+
+.footer__container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer__brand {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.footer__brand h2 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.footer__brand p {
+    margin: 0;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.footer__branches h3 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.footer__branch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.footer__branch {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+}
+
+.footer__branch h4 {
+    margin: 0 0 16px;
+    font-size: 19px;
+}
+
+.footer__branch-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.footer__branch-actions a {
+    text-decoration: none;
+    border-radius: 22px;
+    padding: 9px 14px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: transform 0.2s ease;
+}
+
+.footer__branch-actions a:hover {
+    transform: translateY(-2px);
+}
+
+.footer__whatsapp {
+    background: #2f8b68;
+    color: #ffffff;
+}
+
+.footer__call {
+    background: #f8c94f;
+    color: #0a1a4f;
+}
+
+.footer__location {
+    background: #eef3f9;
+    color: #0a1a4f;
+}
+
+.footer__bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin-top: 35px;
+    padding-top: 18px;
+    text-align: center;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+
+/* =========================
+   Mobile
+   ========================= */
+
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 35px 16px 18px;
+    }
+
+    .footer__brand h2 {
+        font-size: 24px;
+    }
+
+    .footer__branch-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .footer__branch {
+        padding: 16px;
+    }
+
+    .footer__branch-actions a {
+        flex: 1;
+        min-width: 80px;
+    }
+}

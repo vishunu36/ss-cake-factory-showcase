@@ -51,6 +51,49 @@ Run locally
 npm run dev
 ```
 
+## Cake concept previews
+
+When a cake name is not in the local catalog, customers can search Google Images or generate a clearly labeled AI concept preview. Generated previews are not saved to the catalog and do not indicate that a cake is available.
+
+Set `OPENAI_API_KEY` as a server-side environment variable in Vercel. For local development, create an ignored `.env.local` file containing `OPENAI_API_KEY=...`. Do not use a `VITE_` prefix or commit the key. Image generation runs only after the customer clicks the button and may incur provider charges; set suitable usage limits in your OpenAI account.
+
+## Administrator access setup
+
+Administrator sign-in uses Supabase Email and Password. No SMS provider or paid messaging service is used. Supabase Auth accounts must be provisioned by an owner; the application does not expose a sign-up flow. In Supabase Auth settings, disable public sign-ups and enable Email/Password sign-in.
+
+Review and apply all migrations in `supabase/migrations/` to the intended Supabase project, in timestamp order. They add admin membership, RLS-protected operations tables, managed catalog support, public product read RPCs, private media buckets, and the restricted administrator allowlist. Before applying them to an existing project, review the schema and Storage bucket names, take a database backup, and confirm the new `sscf-*` buckets do not already contain public media. The first migration stops if one of its new media buckets already exists as public.
+
+Only these case-insensitive email addresses are authorized administrators:
+
+- `vishwavrp201@gmail.com`
+- `sainaidusainaidu@gmail.com`
+
+Create and confirm these accounts in Supabase Auth; public sign-ups must remain disabled. The restricted-administrator migration activates matching, confirmed accounts that already exist and deactivates active memberships for all other emails. If an account is created later, add its Auth user ID through a trusted SQL/database session:
+
+```sql
+INSERT INTO public.sscf_admin_members (user_id)
+SELECT id
+FROM auth.users
+WHERE lower(btrim(email)) IN (
+  'vishwavrp201@gmail.com',
+  'sainaidusainaidu@gmail.com'
+)
+  AND email_confirmed_at IS NOT NULL
+ON CONFLICT (user_id)
+DO UPDATE SET is_active = true;
+```
+
+The database checks the authenticated user's current, confirmed email against this allowlist and an active membership for every admin-protected operation, including Storage access. It permits at most two active administrators. Never grant browser users permission to manage the membership table. The dashboard can manage products (including the existing local catalog after using “Import local catalog”), orders, celebrations, and website content. The import is repeatable and skips products already imported.
+
+Configure these values in Vercel's project environment settings (and in the ignored `.env.local` for local development):
+
+```text
+VITE_SUPABASE_URL=https://<your-project-ref>.supabase.co
+VITE_SUPABASE_PUBLISHABLE_KEY=<your-publishable-key>
+```
+
+The publishable key is intended for browser use; never put a Supabase service-role/secret key in a `VITE_` variable. Restart the Vite dev server after changing `.env.local`; redeploy after changing Vercel variables. Verify email/password login, logout, session persistence, and RLS/Storage access against the configured Supabase project before production use.
+
 Build project
 
 ```bash

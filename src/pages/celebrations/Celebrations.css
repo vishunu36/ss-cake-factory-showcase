@@ -1,0 +1,86 @@
+.celebrations-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.celebrations-page h1 {
+  font-size: 28px;
+  margin: 0 0 20px;
+}
+
+.celebrations-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.celebration-card {
+  overflow: hidden;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.celebration-card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.celebration-card-content {
+  padding: 8px;
+}
+
+.celebration-card-content h3 {
+  font-size: 14px;
+  margin: 0;
+}
+
+.celebration-card-content p {
+  font-size: 12px;
+  margin: 4px 0 0;
+  color: #666;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .celebrations-page {
+    padding: 8px;
+  }
+
+  .celebrations-page h1 {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .celebrations-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+  }
+
+  .celebration-card {
+    border-radius: 5px;
+  }
+
+  .celebration-card img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+  }
+
+  .celebration-card-content {
+    padding: 4px;
+  }
+
+  .celebration-card-content h3 {
+    font-size: 10px;
+  }
+
+  .celebration-card-content p {
+    display: none;
+  }
+}

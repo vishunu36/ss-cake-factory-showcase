@@ -1,0 +1,277 @@
+.product-details {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  background: #fff;
+  border-radius: 20px;
+}
+
+.product-details__image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.product-details__image img {
+  width: 88%;
+  max-width: 500px;
+  border-radius: 18px;
+  object-fit: cover;
+  transition: .3s;
+}
+
+.product-details__name {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #13235b;
+}
+
+.product-details__price {
+  font-size: 40px;
+  color: #ff5a1f;
+  margin-bottom: 30px;
+}
+
+
+
+.product-details__image img:hover {
+  transform: scale(1.05);
+}
+
+.product-details__info {
+  display: flex;
+  flex-direction: column;
+}
+
+.product-details__info h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.product-details__info h2 {
+  color: #ff5722;
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+
+.product-details__info p {
+  font-size: 20px;
+  margin: 12px 0;
+  color: #444;
+}
+
+.product-details__whatsapp {
+  margin-top: 24px;
+  width: fit-content;
+  padding: 10px 16px;
+  background: #2f7d5c;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: .2s;
+  cursor: pointer;
+}
+
+.product-details__whatsapp:hover {
+  background: #256b4a;
+}
+
+.product-details__branch-list {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 420px;
+}
+
+.product-details__branch-title {
+  font-weight: 700;
+  color: #13235b;
+  margin-bottom: 4px;
+}
+
+.product-details__branch-card {
+  background: #f9f9f9;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.product-details__branch-name {
+  font-weight: 700;
+  color: #13235b;
+  margin-bottom: 8px;
+}
+
+.product-details__branch-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.product-details__branch-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+
+.product-details__branch-btn--wa {
+  background: #2f7d5c;
+  color: white;
+}
+
+.product-details__branch-btn--call {
+  background: #23395b;
+  color: white;
+}
+
+.product-details__branch-btn--loc {
+  background: #e9eef5;
+  color: #23395b;
+}
+
+/* Responsive */
+
+@media (max-width:900px){
+  .product-details {
+    display:grid;
+    grid-template-columns:45% 55%;
+    gap:40px;
+    align-items:start;
+  }
+
+  .product-details__image img{
+    max-width:100%;
+  }
+
+.product-details__info h1{
+font-size:32px;
+}
+
+.product-details__info h2{
+font-size:28px;
+}
+
+.product-details__info p{
+font-size:18px;
+}
+
+.product-details__image{
+    overflow:hidden;
+    border-radius:20px;
+}
+
+.product-details__image img{
+    cursor:zoom-in;
+    transition:.35s;
+}
+
+
+
+.product-details__info h1{
+    font-size:40px;
+    color:#13235b;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+.product-details__info h2{
+    font-size:48px;
+    color:#ff5a1f;
+    margin-bottom:35px;
+    font-weight:700;
+}
+
+/* ================================
+   MOBILE PRODUCT DETAILS
+================================ */
+
+@media (max-width: 768px) {
+
+    .product-details {
+        width: calc(100% - 24px);
+        margin: 20px auto 80px;
+        padding: 20px;
+        box-sizing: border-box;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        border-radius: 22px;
+    }
+
+    .product-details img {
+        width: 100%;
+        height: 280px;
+        object-fit: contain;
+        border-radius: 18px;
+        margin: 0 auto 20px;
+        display: block;
+    }
+
+    .product-details h1 {
+        font-size: 30px;
+        line-height: 1.15;
+        margin: 0 0 15px;
+        text-align: left;
+    }
+
+    .product-details .price {
+        font-size: 38px;
+        font-weight: 700;
+        margin: 5px 0 25px;
+    }
+
+    .product-details p {
+        font-size: 17px;
+        line-height: 1.4;
+        margin: 10px 0;
+    }
+
+    .product-details .whatsapp-btn {
+        width: 100%;
+        min-height: 52px;
+        margin-top: 20px;
+        font-size: 17px;
+        border-radius: 28px;
+    }
+}
+
+.image-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 9999;
+    cursor: zoom-out;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.image-modal__img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+  transition: transform 0.15s ease;
+  transform-origin: center;
+  touch-action: none;
+  user-select: none;
+}
+
+}

@@ -1,0 +1,1267 @@
+/* ============================================================
+   SS Cake Factory — Product Page
+   Responsive · Mobile First · Plain CSS
+   Dynamic Product Grid
+   ============================================================ */
+
+:root {
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+
+  --ink: #172033;
+  --muted: #6b7280;
+
+  --line: #dfe3ea;
+
+  --green: #16805c;
+  --green-dark: #0f6348;
+  --green-soft: #e8f4ef;
+
+  --accent: #071a52;
+  --gold: #d89b32;
+
+  --radius: 10px;
+
+  --shadow-sm: 0 2px 6px rgba(7, 26, 82, 0.08);
+  --shadow-md: 0 5px 14px rgba(7, 26, 82, 0.14);
+}
+
+/* ============================================================
+   GLOBAL
+   ============================================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  width: 100%;
+  min-height: 100vh;
+
+  background: var(--bg);
+  color: var(--ink);
+
+  font-family:
+    "Inter",
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+/* ============================================================
+   PAGE
+   ============================================================ */
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+
+  margin: 0 auto;
+  padding-bottom: 40px;
+
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding:
+    clamp(8px, 1.5vw, 14px)
+    clamp(10px, 2vw, 24px);
+
+  background: rgba(255, 255, 255, 0.97);
+
+  border-bottom: 1px solid var(--line);
+
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+  backdrop-filter: blur(8px);
+}
+
+/* ============================================================
+   HEADER LOGO
+   ============================================================ */
+
+.header__logo {
+  flex: 0 0 auto;
+
+  width: clamp(40px, 5vw, 54px);
+  height: clamp(40px, 5vw, 54px);
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+
+  overflow: hidden;
+
+  background: var(--surface);
+
+  border: 1px solid var(--line);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.header__logo img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+.header__logo-mark {
+  font-size: clamp(15px, 2vw, 20px);
+
+  font-weight: 800;
+
+  color: var(--accent);
+}
+
+/* ============================================================
+   HEADER TITLE
+   ============================================================ */
+
+.header__title {
+  flex: 1 1 auto;
+
+  min-width: 0;
+
+  text-align: center;
+}
+
+.header__name {
+  margin: 0;
+
+  font-size: clamp(14px, 1.5vw, 18px);
+
+  font-weight: 800;
+
+  letter-spacing: 0.4px;
+
+  color: var(--ink);
+
+  white-space: nowrap;
+
+  overflow: hidden;
+
+  text-overflow: ellipsis;
+}
+
+.header__tag {
+  margin: 2px 0 0;
+
+  font-size: clamp(9px, 1vw, 12px);
+
+  color: var(--muted);
+}
+
+/* ============================================================
+   HEADER FILTER
+   ============================================================ */
+
+.header__filter {
+  flex: 0 0 auto;
+
+  width: clamp(36px, 4vw, 44px);
+  height: clamp(36px, 4vw, 44px);
+
+  display: grid;
+  place-items: center;
+
+  color: var(--ink);
+
+  background: var(--bg);
+
+  border: 1px solid var(--line);
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition:
+    background 0.15s ease,
+    transform 0.15s ease;
+}
+
+.header__filter:hover {
+  background: #eceef2;
+}
+
+.header__filter:active {
+  transform: scale(0.94);
+}
+
+/* ============================================================
+   SEARCH
+   ============================================================ */
+
+.search {
+  position: relative;
+
+  width: min(100% - 24px, 900px);
+
+  margin:
+    clamp(10px, 2vw, 18px)
+    auto 0;
+}
+
+.search__icon {
+  position: absolute;
+
+  left: 15px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: var(--muted);
+
+  pointer-events: none;
+}
+
+.search__input {
+  width: 100%;
+
+  min-height: 42px;
+
+  padding:
+    10px
+    16px
+    10px
+    44px;
+
+  font-size: clamp(12px, 1.3vw, 15px);
+
+  color: var(--ink);
+
+  background: var(--surface);
+
+  border: 1px solid var(--line);
+
+  border-radius: 999px;
+
+  outline: none;
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.search__input::placeholder {
+  color: var(--muted);
+}
+
+.search__input:focus {
+  border-color: var(--green);
+
+  box-shadow:
+    0 0 0 3px rgba(22, 128, 92, 0.12);
+}
+
+/* ============================================================
+   HORIZONTAL SCROLLERS
+   ============================================================ */
+
+.scroller {
+  width: 100%;
+
+  display: flex;
+
+  gap: 8px;
+
+  padding:
+    14px
+    max(12px, 3vw);
+
+  overflow-x: auto;
+
+  scrollbar-width: none;
+
+  -webkit-overflow-scrolling: touch;
+}
+
+.scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.scroller--filters {
+  padding-top: 0;
+  padding-bottom: 6px;
+}
+
+/* ============================================================
+   CATEGORY CHIP
+   ============================================================ */
+
+.chip {
+  flex: 0 0 auto;
+
+  padding: 8px 14px;
+
+  font-size: clamp(11px, 1.2vw, 14px);
+
+  font-weight: 600;
+
+  color: var(--ink);
+
+  background: var(--surface);
+
+  border: 1px solid var(--line);
+
+  border-radius: 999px;
+
+  box-shadow: var(--shadow-sm);
+
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.chip:hover {
+  border-color: var(--green);
+}
+
+.chip--active {
+  color: #fff;
+
+  background: var(--green);
+
+  border-color: var(--green);
+
+  box-shadow:
+    0 4px 10px rgba(22, 128, 92, 0.22);
+}
+
+/* ============================================================
+   FILTER CHIP
+   ============================================================ */
+
+.fchip {
+  flex: 0 0 auto;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 5px;
+
+  padding: 7px 12px;
+
+  font-size: clamp(10px, 1.1vw, 13px);
+
+  font-weight: 600;
+
+  color: var(--ink);
+
+  background: var(--surface);
+
+  border: 1px solid var(--line);
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+}
+
+.fchip__caret {
+  font-size: 9px;
+
+  color: var(--muted);
+}
+
+.fchip--active {
+  color: var(--green-dark);
+
+  background: var(--green-soft);
+
+  border-color: var(--green);
+}
+
+.fchip--active .fchip__caret {
+  color: var(--green-dark);
+}
+
+/* ============================================================
+   FILTER DROPDOWN
+   ============================================================ */
+
+.filters {
+  display: flex;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+  padding:
+    0
+    max(12px, 3vw)
+    12px;
+}
+
+.filter {
+  position: relative;
+}
+
+.filter__menu {
+  position: absolute;
+
+  top: calc(100% + 6px);
+  left: 0;
+
+  z-index: 200;
+
+  min-width: 180px;
+
+  background: #fff;
+
+  border: 1px solid var(--line);
+
+  border-radius: 10px;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.12);
+
+  overflow: hidden;
+}
+
+.filter__menu button {
+  display: block;
+
+  width: 100%;
+
+  padding: 11px 14px;
+
+  border: none;
+
+  background: #fff;
+
+  color: var(--ink);
+
+  text-align: left;
+
+  cursor: pointer;
+
+  font-size: 13px;
+}
+
+.filter__menu button:hover {
+  background: var(--bg);
+}
+
+/* ============================================================
+   PRODUCT GRID
+   ============================================================ */
+
+/* ================================
+   PRODUCT GRID
+================================ */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+  padding: 6px;
+}
+
+/* Mobile: very compact cards */
+@media (max-width: 639px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+    padding: 5px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    padding: 12px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding: 16px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+  }
+}
+
+/* ============================================================
+   PRODUCT CARD
+   ============================================================ */
+
+.card {
+  min-width: 0;
+
+  display: flex;
+
+  flex-direction: column;
+
+  background: var(--surface);
+
+  border: 1px solid var(--line);
+
+  border-radius:
+    clamp(8px, 1vw, 12px);
+
+  box-shadow: var(--shadow-sm);
+
+  overflow: visible;
+
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    transform: translateY(-2px);
+
+    box-shadow: var(--shadow-md);
+  }
+}
+
+/* ============================================================
+   PRODUCT IMAGE
+   ============================================================ */
+
+.card__media {
+  position: relative;
+  width: 100%;
+  height: 110px;
+  background: #f1f3f6;
+  border-radius: 9px 9px 0 0;
+  overflow: hidden;
+}
+
+.card__img {
+  width: 100%;
+  height: 100%;
+  display: block;
+
+  object-fit: contain;
+
+  background: #f1f3f6;
+}
+
+@media (hover: hover) {
+  .card:hover .card__img {
+    transform: scale(1.02);
+  }
+}
+
+/* ============================================================
+   ADD BUTTON
+   ============================================================ */
+
+.card__add {
+  position: absolute;
+
+  right: 7px;
+  bottom: -9px;
+
+  z-index: 5;
+
+  width: clamp(26px, 3vw, 34px);
+  height: clamp(26px, 3vw, 34px);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 0;
+
+  color: #fff;
+
+  background: var(--green);
+
+  border: 2px solid #fff;
+
+  border-radius: 8px;
+
+  font-size: clamp(15px, 1.7vw, 20px);
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 2px 7px rgba(0, 0, 0, 0.16);
+
+  transition:
+    transform 0.12s ease,
+    background 0.12s ease;
+}
+
+.card__add:hover {
+  background: var(--green-dark);
+}
+
+.card__add:active {
+  transform: scale(0.9);
+}
+
+/* ============================================================
+   STEPPER
+   ============================================================ */
+
+.card__stepper {
+  position: absolute;
+
+  right: 7px;
+  bottom: -9px;
+
+  z-index: 5;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  background: var(--green);
+
+  border: 2px solid #fff;
+
+  border-radius: 8px;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 2px 7px rgba(0, 0, 0, 0.16);
+}
+
+.card__stepper button {
+  width: clamp(23px, 2.8vw, 30px);
+
+  height: clamp(25px, 3vw, 30px);
+
+  padding: 0;
+
+  border: none;
+
+  background: transparent;
+
+  color: #fff;
+
+  font-size: clamp(14px, 1.5vw, 18px);
+
+  cursor: pointer;
+}
+
+.card__stepper button:hover {
+  background: var(--green-dark);
+}
+
+.card__stepper span {
+  min-width: 18px;
+
+  text-align: center;
+
+  color: #fff;
+
+  font-size: clamp(9px, 1vw, 12px);
+
+  font-weight: 700;
+}
+
+/* ============================================================
+   CARD BODY
+   ============================================================ */
+
+.card__body {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+
+  padding: 6px 8px 7px;
+}
+
+/* ============================================================
+   RATING
+   ============================================================ */
+
+.card__rating {
+  align-self: flex-start;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 2px;
+
+  padding: 2px 5px;
+
+  font-size: clamp(7px, 0.8vw, 11px);
+
+  font-weight: 700;
+
+  color: var(--green-dark);
+
+  background: var(--green-soft);
+
+  border-radius: 5px;
+}
+
+.card__star {
+  font-size: inherit;
+}
+
+/* ============================================================
+   PRODUCT NAME
+   ============================================================ */
+
+.card__name {
+  margin: 1px 0 0;
+
+  color: #071a52;
+
+  font-size: clamp(10px, 0.85vw, 13px);
+  font-weight: 700;
+
+  line-height: 1.15;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  -webkit-box-orient: vertical;
+
+  overflow: hidden;
+
+  white-space: normal;
+
+  min-height: 15px;
+}
+
+/* ============================================================
+   WEIGHT
+   ============================================================ */
+
+.card__weight {
+  margin: 0;
+
+  color: #6b7280;
+
+  font-size: clamp(8px, 0.7vw, 10px);
+
+  line-height: 1.1;
+}
+
+.card__price {
+  margin: 2px 0 0;
+
+  color: #071a52;
+
+  font-size: clamp(10px, 0.85vw, 13px);
+
+  font-weight: 800;
+
+  line-height: 1.1;
+}
+
+/* ============================================================
+   WHATSAPP BUTTON
+   ============================================================ */
+
+.card__whatsapp {
+  width: 100%;
+
+  height: 23px;
+
+  margin-top: 3px;
+
+  padding: 2px 4px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 5px;
+
+  background: #16805c;
+  color: #ffffff;
+
+  font-size: 8px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+}
+.card__whatsapp:hover {
+  background: var(--green-dark);
+
+  border-color: var(--green-dark);
+}
+
+.card__whatsapp:active {
+  transform: scale(0.98);
+}
+
+/* ============================================================
+   BRANCH LIST
+   ============================================================ */
+
+.card__branch-list {
+  width: 100%;
+
+  margin-top: 5px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.card__branch-title {
+  margin: 0;
+
+  color: var(--accent);
+
+  font-size: clamp(8px, 0.9vw, 11px);
+
+  font-weight: 700;
+}
+
+.card__branch-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 10px;
+}
+
+.card__branch-name {
+  color: #0a1a4f;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.card__branch-actions {
+  display: flex;
+
+  gap: 3px;
+}
+
+.card__branch-btn {
+  flex: 1;
+
+  min-width: 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 4px 3px;
+
+  border-radius: 5px;
+
+  text-decoration: none;
+
+  font-size: clamp(7px, 0.75vw, 10px);
+
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.card__branch-btn--wa {
+  color: #fff;
+
+  background: var(--green);
+}
+
+.card__branch-btn--call {
+  color: #fff;
+
+  background: var(--accent);
+}
+
+.card__branch-btn--loc {
+  color: #fff;
+
+  background: var(--gold);
+}
+
+/* ============================================================
+   EMPTY STATE
+   ============================================================ */
+
+.grid__empty {
+  grid-column: 1 / -1;
+
+  width: 100%;
+
+  padding: 40px 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+
+  color: var(--muted);
+
+  font-size: 14px;
+}
+
+.grid__externalSearch {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 12px;
+  padding: 0 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.grid__generateConcept {
+  min-height: 44px;
+  margin-top: 10px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--green);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.grid__generateConcept:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.grid__conceptNotice,
+.grid__conceptError {
+  max-width: 520px;
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.grid__conceptError {
+  color: #b42318;
+}
+
+.grid__conceptPreview {
+  width: min(100%, 440px);
+  margin: 20px auto 0;
+}
+
+.grid__conceptPreview img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+}
+
+.grid__conceptPreview figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ============================================================
+   ACCESSIBILITY
+   ============================================================ */
+
+button:focus-visible,
+a:focus-visible,
+.search__input:focus-visible {
+  outline: 2px solid var(--green);
+
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   TABLET
+   ============================================================ */
+
+@media (min-width: 600px) {
+
+  .grid {
+    /*
+       3 columns when enough width is available.
+    */
+
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+  .search {
+    width: min(92%, 800px);
+  }
+}
+
+/* ============================================================
+   DESKTOP
+   ============================================================ */
+
+.grid {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 7px;
+
+  padding: 4px 8px 70px;
+}
+
+@media (min-width: 600px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+}
+
+@media (min-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+/* ============================================================
+   LARGE DESKTOP
+   ============================================================ */
+
+@media (min-width: 1300px) {
+
+  .grid {
+    /*
+       5 columns only when the screen is genuinely wide.
+    */
+
+    grid-template-columns:
+      repeat(5, minmax(0, 1fr));
+
+    max-width: 1500px;
+  }
+}
+
+/* ============================================================
+   VERY SMALL PHONES
+   ============================================================ */
+
+@media (max-width: 380px) {
+
+  .grid {
+    gap: 5px;
+
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  .card {
+    border-radius: 8px;
+  }
+
+  .card__media {
+    aspect-ratio: 1.18 / 1;
+  }
+
+  .card__body {
+    padding:
+      7px
+      5px
+      5px;
+  }
+
+  .card__name {
+    font-size: 10px;
+  }
+
+  .card__weight {
+    font-size: 8px;
+  }
+
+  .card__price {
+    font-size: 11px;
+  }
+
+  .card__whatsapp {
+    min-height: 23px;
+
+    font-size: 8px;
+  }
+}
+
+/* ============================================================
+   REDUCE MOTION
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+
+    transition-duration: 0.01ms !important;
+
+    animation-duration: 0.01ms !important;
+
+    animation-iteration-count: 1 !important;
+  }
+
+
+}
+
+/* =====================================================
+   PRODUCT LIST GRID - FINAL FIX
+===================================================== */
+
+.page .grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+  width: 100% !important;
+  padding: 10px !important;
+  box-sizing: border-box !important;
+}
+
+/* Mobile */
+@media (max-width: 639px) {
+  .page .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .page .grid .pc {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+}
+
+/* Tablet */
+@media (min-width: 640px) {
+  .page .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+  }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  .page .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+  }
+}
+
+/* Large desktop */
+@media (min-width: 1200px) {
+  .page .grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+  }
+}
+
+/* FINAL PRODUCT GRID FIX */
+
+.page .grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+  width: 100% !important;
+  padding: 10px !important;
+  box-sizing: border-box !important;
+}
+
+.page .grid .pc {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+/* Tablet */
+@media (min-width: 640px) {
+  .page .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  .page .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Large desktop */
+@media (min-width: 1200px) {
+  .page .grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  }
+}

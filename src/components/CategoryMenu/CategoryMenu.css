@@ -1,0 +1,310 @@
+/* ==========================================================================
+   SS Cake Factory — category menu
+   Plain CSS. All selectors are scoped under .sscf-category-*
+   ========================================================================== */
+
+.sscf-category-section {
+  --sscf-plum: #3d1029;
+  --sscf-berry: #d81b60;
+  --sscf-butter: #ffc94d;
+  --sscf-ink-soft: #6b4a5c;
+  --sscf-line: rgba(61, 16, 41, 0.08);
+  --sscf-card-radius: 22px;
+
+  padding: 56px 24px;
+  background: linear-gradient(180deg, #fff8f4 0%, #ffffff 100%);
+  font-family: "Poppins", "Segoe UI", -apple-system, BlinkMacSystemFont,
+    "Helvetica Neue", Arial, sans-serif;
+  color: var(--sscf-plum);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sscf-category-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* ------------------------------------------------------------------ header */
+
+.sscf-category-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.sscf-category-eyebrow {
+  margin: 0 0 8px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sscf-berry);
+}
+
+.sscf-category-title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.sscf-category-viewall {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: #fff;
+  box-shadow: inset 0 0 0 1.5px var(--sscf-line),
+    0 4px 14px rgba(61, 16, 41, 0.05);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--sscf-plum);
+  transition: box-shadow 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+
+.sscf-category-viewall:hover {
+  color: var(--sscf-berry);
+  box-shadow: inset 0 0 0 1.5px rgba(216, 27, 96, 0.35),
+    0 8px 20px rgba(216, 27, 96, 0.14);
+  transform: translateY(-2px);
+}
+
+.sscf-category-viewall-arrow {
+  transition: transform 0.25s ease;
+}
+
+.sscf-category-viewall:hover .sscf-category-viewall-arrow {
+  transform: translateX(3px);
+}
+
+.sscf-category-viewall:focus-visible {
+  outline: 3px solid var(--sscf-plum);
+  outline-offset: 3px;
+}
+
+/* -------------------------------------------------------------------- grid */
+
+.sscf-category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sscf-category-item {
+  display: flex;
+}
+
+/* -------------------------------------------------------------------- card */
+
+.sscf-category-card {
+  --sscf-category-tint: #ffe4ec;
+
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 14px 14px 18px;
+  border: 0;
+  border-radius: var(--sscf-card-radius);
+  background: #fff;
+  box-shadow: inset 0 0 0 1.5px var(--sscf-line),
+    0 6px 18px rgba(61, 16, 41, 0.05);
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease;
+}
+
+.sscf-category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: inset 0 0 0 1.5px rgba(216, 27, 96, 0.22),
+    0 18px 34px rgba(61, 16, 41, 0.12);
+}
+
+.sscf-category-card:active {
+  transform: translateY(-2px) scale(0.99);
+}
+
+.sscf-category-card:focus-visible {
+  outline: 3px solid var(--sscf-plum);
+  outline-offset: 3px;
+}
+
+/* tinted image well, one shade per category */
+.sscf-category-media {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 16px;
+  background: linear-gradient(
+    160deg,
+    var(--sscf-category-tint) 0%,
+    rgba(255, 255, 255, 0.55) 100%
+  );
+}
+
+.sscf-category-media::after {
+  content: "";
+  position: absolute;
+  inset: auto -20% -55% -20%;
+  height: 70%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 0%,
+    rgba(255, 255, 255, 0.65) 0%,
+    rgba(255, 255, 255, 0) 70%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.sscf-category-card:hover .sscf-category-media::after {
+  opacity: 1;
+}
+
+.sscf-category-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sscf-category-card:hover .sscf-category-img {
+  transform: scale(1.07);
+}
+
+/* ------------------------------------------------------------------ labels */
+
+.sscf-category-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 14px 4px 0;
+}
+
+.sscf-category-name {
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  transition: color 0.25s ease;
+}
+
+.sscf-category-card:hover .sscf-category-name {
+  color: var(--sscf-berry);
+}
+
+.sscf-category-note {
+  position: relative;
+  padding-left: 14px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--sscf-ink-soft);
+}
+
+.sscf-category-note::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.48em;
+  width: 6px;
+  height: 6px;
+  border-radius: 2px;
+  background: var(--sscf-butter);
+  transform: rotate(45deg);
+}
+
+/* -------------------------------------------------------------- responsive */
+
+@media (max-width: 1024px) {
+  .sscf-category-section {
+    padding: 48px 20px;
+  }
+
+  .sscf-category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+@media (max-width: 720px) {
+  .sscf-category-section {
+    padding: 40px 16px;
+  }
+
+  .sscf-category-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  .sscf-category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .sscf-category-card {
+    padding: 10px 10px 14px;
+    border-radius: 18px;
+  }
+
+  .sscf-category-media {
+    border-radius: 13px;
+  }
+
+  .sscf-category-body {
+    padding-top: 11px;
+  }
+
+  .sscf-category-name {
+    font-size: 0.9rem;
+  }
+
+  .sscf-category-note {
+    font-size: 0.74rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .sscf-category-grid {
+    gap: 11px;
+  }
+
+  .sscf-category-name {
+    font-size: 0.85rem;
+  }
+}
+
+/* ----------------------------------------------------------- a11y niceties */
+
+@media (prefers-reduced-motion: reduce) {
+  .sscf-category-card,
+  .sscf-category-img,
+  .sscf-category-viewall,
+  .sscf-category-viewall-arrow,
+  .sscf-category-media::after {
+    transition: none;
+  }
+
+  .sscf-category-card:hover {
+    transform: none;
+  }
+
+  .sscf-category-card:hover .sscf-category-img {
+    transform: none;
+  }
+}

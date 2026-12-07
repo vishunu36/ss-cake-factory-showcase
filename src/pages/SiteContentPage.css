@@ -1,0 +1,25 @@
+.site-content-page {
+  width: min(900px, calc(100% - 40px));
+  min-height: 45vh;
+  margin: 36px auto;
+  padding: clamp(24px, 5vw, 48px);
+  border-radius: 16px;
+  background: #fff;
+  color: #263248;
+}
+
+.site-content-page h1 {
+  margin: 0 0 20px;
+  color: #12356b;
+}
+
+.site-content-page p {
+  line-height: 1.75;
+  white-space: pre-wrap;
+}
+
+.site-content-page__status {
+  min-height: 45vh;
+  padding: 32px 20px;
+  text-align: center;
+}

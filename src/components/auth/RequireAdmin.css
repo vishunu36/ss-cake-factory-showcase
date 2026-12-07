@@ -1,0 +1,35 @@
+.admin-access-bar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 20px 0;
+}
+
+.admin-access-bar p {
+  margin: 0;
+  color: #a12622;
+}
+
+.admin-access-bar button {
+  padding: 9px 16px;
+  border: 1px solid #12356b;
+  border-radius: 8px;
+  background: white;
+  color: #12356b;
+  cursor: pointer;
+}
+
+.admin-access-bar button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+@media (max-width: 700px) {
+  .admin-access-bar {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+}

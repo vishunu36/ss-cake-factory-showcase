@@ -1,0 +1,104 @@
+/* ========================================
+   HOME - BRANCH SECTION
+   ======================================== */
+
+.home__branch-list {
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.home__branch-title {
+    color: #0a1a4f;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.home__branch-card {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 10px;
+    backdrop-filter: blur(6px);
+}
+
+.home__branch-name {
+    color: #0a1a4f;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.home__branch-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.home__branch-btn {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+/* ========================================
+   MOBILE RESPONSIVE - HOME
+   ======================================== */
+
+@media (max-width: 768px) {
+
+    .home__branch-list {
+        width: 100%;
+        margin-top: 12px;
+        gap: 10px;
+    }
+
+    .home__branch-title {
+        font-size: 15px;
+    }
+
+    .home__branch-card {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .home__branch-name {
+        font-size: 15px;
+        margin-bottom: 8px;
+    }
+
+    .home__branch-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .home__branch-btn {
+        min-height: 42px;
+        padding: 9px 14px;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .home__branch-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .home__branch-btn {
+        width: 100%;
+        min-height: 42px;
+        text-align: center;
+    }
+
+    .home__branch-actions .location-btn {
+        grid-column: 1 / -1;
+    }
+}

@@ -1,0 +1,17 @@
+/*
+ * Splash module styles — scoped to this feature.
+ * Fonts are imported here (not in index.html / index.css) so the
+ * module stays self-contained and no global files are modified.
+ *
+ * Cormorant Garamond — display serif (patisserie / premium feel)
+ * Jost               — light geometric sans for the tracked tagline
+ */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400&display=swap");
+
+.font-splash-display {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+.font-splash-body {
+  font-family: "Jost", ui-sans-serif, system-ui, sans-serif;
+}

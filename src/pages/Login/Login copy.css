@@ -1,0 +1,13 @@
+.login {
+  padding: 1rem 0;
+}
+
+.login__title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.login__text {
+  color: #555;
+}

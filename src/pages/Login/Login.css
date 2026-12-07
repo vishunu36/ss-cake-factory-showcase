@@ -1,0 +1,126 @@
+.login {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #f8f9fc;
+}
+
+.login_title {
+  margin-bottom: 24px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #0b2a5b;
+}
+
+.login_form {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.login_form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border: 1px solid #d5d9e2;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login_form input:disabled {
+  cursor: wait;
+}
+
+.login_form input:focus {
+  border-color: #0b2a5b;
+  box-shadow: 0 0 0 3px rgba(11, 42, 91, 0.1);
+}
+
+.login_form label {
+  margin-bottom: -10px;
+  color: #172033;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login_form button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #0b2a5b;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.login_form button:hover {
+  background: #123d7a;
+}
+
+.login_form button:active {
+  transform: scale(0.98);
+}
+
+.login_form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login_form .login_secondary {
+  padding: 8px;
+  color: #0b2a5b;
+  background: transparent;
+}
+
+.login_form .login_secondary:hover {
+  background: #f3f5f9;
+}
+
+.login_form p {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.login_form p[role="status"] {
+  color: #a62929;
+}
+
+.login_notice {
+  max-width: 420px;
+  margin: 0 0 16px;
+  color: #a62929;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .login {
+    min-height: calc(100dvh - 70px);
+    padding: 28px 16px;
+  }
+
+  .login_title {
+    font-size: 27px;
+    text-align: center;
+  }
+
+  .login_form {
+    padding: 24px 20px;
+  }
+}
