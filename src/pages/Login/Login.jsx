@@ -44,6 +44,7 @@ export default function Login() {
       try {
         isAdmin = await checkAdminAccess();
       } catch (error) {
+        console.error("Administrator access verification failed:", error);
         verificationError = error;
       }
 
@@ -60,11 +61,16 @@ export default function Login() {
             "Administrator access could not be confirmed and sign-out failed. Close this browser session and contact the site owner.",
           );
         } else {
-          setMessage(
-            verificationError
-              ? "Administrator access could not be verified. Please contact the site owner."
-              : "This account is not enabled for administrator access.",
-          );
+          let failureMessage = "This account is not enabled for administrator access.";
+          if (verificationError) {
+            const missingDatabaseObject = ["PGRST202", "42P01"].includes(
+              verificationError.code,
+            );
+            failureMessage = missingDatabaseObject
+              ? "Supabase setup is incomplete: the admin database function or table is missing. The site owner must apply every SQL file in supabase/migrations/ to the configured Supabase project, in order, then retry."
+              : "Administrator access could not be verified. Check the Supabase project setup and contact the site owner.";
+          }
+          setMessage(failureMessage);
         }
         return;
       }

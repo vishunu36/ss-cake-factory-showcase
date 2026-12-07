@@ -75,6 +75,8 @@ Only these case-insensitive email addresses are authorized administrators:
 - `vishwavrp201@gmail.com`
 - `sainaidusainaidu@gmail.com`
 
+If sign-in displays “Supabase setup is incomplete” or “Administrator access could not be verified,” check that the site's `VITE_SUPABASE_URL` points to the intended project and apply every SQL migration in `supabase/migrations/` to that project in timestamp order. Review the migrations and take a backup before applying them to an existing database. If the functions were just created but Supabase still reports `PGRST202`, reload the API schema cache from the Supabase SQL Editor with `NOTIFY pgrst, 'reload schema';`. Do not bypass the administrator verification or grant browser access to the membership table.
+
 Create and confirm these accounts in Supabase Auth; public sign-ups must remain disabled. The restricted-administrator migration activates matching, confirmed accounts that already exist and deactivates active memberships for all other emails. If an account is created later, add its Auth user ID through a trusted SQL/database session:
 
 ```sql
