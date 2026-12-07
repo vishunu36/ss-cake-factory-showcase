@@ -352,7 +352,6 @@ export default function Product() {
         {visible.map((p) => (
   <ProductCard
     key={p.id}
-    product={p}
     image={p.image}
     name={p.name}
     rating={p.rating}

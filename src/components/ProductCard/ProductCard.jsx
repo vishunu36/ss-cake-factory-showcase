@@ -1,9 +1,7 @@
 import { useState } from "react";
-import WhatsAppProductInquiry from "../WhatsAppProductInquiry/WhatsAppProductInquiry";
 import "./ProductCard.css";
 
 export default function ProductCard({
-  product,
   image,
   name = "Belgian Chocolate Truffle",
   rating = 4.8,
@@ -97,7 +95,6 @@ export default function ProductCard({
         <button className="pc__details" onClick={onViewDetails}>
           View Details
         </button>
-        <WhatsAppProductInquiry product={product} variant="card" />
       </div>
     </article>
   );

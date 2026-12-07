@@ -28,9 +28,9 @@ https://ss-cake-factory-showcase.vercel.app
 
 ## Product WhatsApp inquiries
 
-The product cards and product details page open WhatsApp with a prefilled message containing the selected product's ID, name, price, category, description, and exact image URL. Local catalog images use the deployed site's asset URL; managed catalog images use a Supabase signed URL generated when the customer clicks the inquiry button. These signed image links expire after one hour.
+The product details page has an inquiry button that opens WhatsApp with a prefilled message containing the selected product's ID, name, price, category, description, and exact image URL. Local catalog images use the deployed site's asset URL; managed catalog images use a Supabase signed URL generated when the customer clicks the inquiry button. These signed image links expire after one hour.
 
-WhatsApp click-to-chat cannot attach an image file automatically. The image URL is included in the message, and the selected image remains visible on the product card or details page so the customer can review it before opening WhatsApp.
+WhatsApp click-to-chat cannot attach an image file automatically. The image URL is included in the message, and the selected image is displayed on the product details page so the customer can review it before opening WhatsApp.
 
 ## Project Screenshots
 
