@@ -59,6 +59,7 @@ export default function Product() {
 
         return {
           ...item,
+          imageSource: item.image || "",
           image,
           price: Number(item.price || 0),
           mrp: Number(item.mrp || 0),
@@ -351,6 +352,7 @@ export default function Product() {
         {visible.map((p) => (
   <ProductCard
     key={p.id}
+    product={p}
     image={p.image}
     name={p.name}
     rating={p.rating}

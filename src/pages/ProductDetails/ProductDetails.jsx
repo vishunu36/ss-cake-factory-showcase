@@ -2,6 +2,7 @@ import { useParams } from "react-router-dom";
 import cakes from "../../data/cakes";
 import { useEffect, useState, useRef } from "react";
 import { supabase } from "../../lib/supabase";
+import WhatsAppProductInquiry from "../../components/WhatsAppProductInquiry/WhatsAppProductInquiry";
 
 import "./ProductDetails.css";
 
@@ -100,6 +101,7 @@ const handlePointerUp = (e) => {
           if (active) {
             setCake({
               ...item,
+              imageSource: item.image || "",
               image,
               price: Number(item.price || 0),
               rating: "New",
@@ -164,12 +166,7 @@ const handlePointerUp = (e) => {
   }
 
   // Backend image URL
-  const imageUrl = !cake.image
-    ? "/assets/cake1.jpeg"
-    : cake.image.startsWith("http") || cake.image.startsWith("/")
-      ? cake.image
-      : `http://localhost:8080${cake.image}`;
-  const whatsappHref = "https://wa.me/919666725858";
+  const imageUrl = cake.image || "";
   const locationUrl =
     "https://www.google.com/maps/place/17%C2%B019'13.8%22N+78%C2%B033'47.9%22E/@17.3204968,78.5625525,18z/data=!4m4!3m3!8m2!3d17.3205!4d78.5633056?entry=tts&g_ep=EgoyMDI2MDUyMC4wIPu8ASoASAFQAw%3D%3D&skid=588620de-cf50-4eb2-a8ab-16b8e18df800";
 
@@ -203,6 +200,16 @@ const handlePointerUp = (e) => {
         </p>
 
         <p>
+          <strong>Category:</strong> {cake.category || cake.category_key || "Not listed"}
+        </p>
+
+        {cake.description && (
+          <p>
+            <strong>Description:</strong> {cake.description}
+          </p>
+        )}
+
+        <p>
           <strong>Weight:</strong> {cake.weight}
         </p>
 
@@ -211,14 +218,7 @@ const handlePointerUp = (e) => {
         </p>
 
         <div className="product-details__branch-actions">
-          <a
-            href={whatsappHref}
-            target="_blank"
-            rel="noreferrer"
-            className="product-details__whatsapp"
-          >
-            WhatsApp Order
-          </a>
+          <WhatsAppProductInquiry product={cake} />
 
           <a
             href="tel:+919666725858"

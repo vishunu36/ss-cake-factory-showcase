@@ -1,0 +1,84 @@
+.whatsapp-inquiry {
+  width: 100%;
+}
+
+.whatsapp-inquiry__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: #168a4b;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.whatsapp-inquiry__button:hover:not(:disabled) {
+  background: #106f3b;
+  transform: translateY(-1px);
+}
+
+.whatsapp-inquiry__button:focus-visible {
+  outline: 3px solid #91dfae;
+  outline-offset: 2px;
+}
+
+.whatsapp-inquiry__button:disabled {
+  cursor: wait;
+  opacity: 0.75;
+}
+
+.whatsapp-inquiry__button svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+  fill: currentColor;
+}
+
+.whatsapp-inquiry__feedback {
+  margin: 6px 0 0;
+  color: #286044;
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.whatsapp-inquiry__feedback.is-error {
+  color: #a12622;
+}
+
+.whatsapp-inquiry__feedback:empty {
+  display: none;
+}
+
+.whatsapp-inquiry--card .whatsapp-inquiry__button {
+  width: 100%;
+  min-height: 38px;
+  padding: 7px 8px;
+  font-size: 0.78rem;
+}
+
+.whatsapp-inquiry--card .whatsapp-inquiry__button svg {
+  width: 17px;
+  height: 17px;
+}
+
+.whatsapp-inquiry--details .whatsapp-inquiry__button {
+  min-width: min(100%, 240px);
+}
+
+.whatsapp-inquiry__feedback:not(:empty) {
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-inquiry__button {
+    transition: none;
+  }
+}

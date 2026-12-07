@@ -11,6 +11,7 @@ https://ss-cake-factory-showcase.vercel.app
 - Responsive design
 - Cake gallery showcase
 - WhatsApp ordering integration
+- Product-specific WhatsApp inquiries with selected product details and image links
 - Contact information
 - Location integration
 - Mobile-friendly layout
@@ -24,6 +25,12 @@ https://ss-cake-factory-showcase.vercel.app
 - HTML5
 - CSS3
 - Vercel
+
+## Product WhatsApp inquiries
+
+The product cards and product details page open WhatsApp with a prefilled message containing the selected product's ID, name, price, category, description, and exact image URL. Local catalog images use the deployed site's asset URL; managed catalog images use a Supabase signed URL generated when the customer clicks the inquiry button. These signed image links expire after one hour.
+
+WhatsApp click-to-chat cannot attach an image file automatically. The image URL is included in the message, and the selected image remains visible on the product card or details page so the customer can review it before opening WhatsApp.
 
 ## Project Screenshots
 
